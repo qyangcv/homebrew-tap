@@ -18,9 +18,12 @@ cask "rede" do
   app "Rede.app"
 
   zap trash: [
-    "~/Library/Application Support/dev.qyang.Rede",
+    "~/Library/Application Support/Rede",
     "~/Library/Caches/dev.qyang.Rede",
+    "~/Library/Caches/Rede",
+    "~/Library/HTTPStorages/dev.qyang.Rede",
+    "~/Library/HTTPStorages/dev.qyang.Rede.binarycookies",
     "~/Library/Preferences/dev.qyang.Rede.plist",
-    "~/Library/Saved Application State/dev.qyang.Rede.savedState",
+    "~/Library/WebKit/dev.qyang.Rede",
   ]
 end
