@@ -1,6 +1,6 @@
 cask "rede" do
-  version "2.8.4"
-  sha256 "6cb150ae255b25cb29d24ff994a5bf6ffc01e8984406913cc76b4da0184b1c3b"
+  version "2.8.5"
+  sha256 "b72d6db8bd576b83577fee45360b2dbdfdc7117754da64201f11e0d6a1f7f90a"
 
   url "https://github.com/qyangcv/Rede/releases/download/v#{version}/Rede-#{version}.dmg"
   name "Rede"
